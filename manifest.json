@@ -1,0 +1,81 @@
+{
+  "schema": "ngu-yeu-remote-manifest-v0.1",
+  "version": "0.1.0",
+  "species_count": 3224,
+  "anchor_count": 230,
+  "shard_count": 13,
+  "files": {
+    "README_GITHUB.md": {
+      "bytes": 1977,
+      "sha256": "edd7a3038614df19295a8eb185d142cee1c87ceb06f5bb9e2fcaa1bd82972fd7"
+    },
+    "data/bestiary/shards/species-0001-0256.json": {
+      "bytes": 806137,
+      "sha256": "021c78ff3cc0959be2308b9dcbcc88eab209cda64bc69d19130cfd6be50ac0ca"
+    },
+    "data/bestiary/shards/species-0257-0512.json": {
+      "bytes": 833317,
+      "sha256": "6bd5a33ffbd7d31a8f14fc8985bfc2ad9a87aca88ec955789de5d38b21e01b11"
+    },
+    "data/bestiary/shards/species-0513-0768.json": {
+      "bytes": 689533,
+      "sha256": "0e7407292e349df5066b657a0a53f4dd2fc8f55bb37cd50c9a01f8cf5e8c50a3"
+    },
+    "data/bestiary/shards/species-0769-1024.json": {
+      "bytes": 608216,
+      "sha256": "f8e0b3fc958ff72108819beafbcc0a0b37e0e3d0ee1c38ba1e0777f64b81f873"
+    },
+    "data/bestiary/shards/species-1025-1280.json": {
+      "bytes": 514552,
+      "sha256": "e2be7b460f83fe364eed3eb37fafd1bda3e11fdaf3b5677adcdf84d574b007f4"
+    },
+    "data/bestiary/shards/species-1281-1536.json": {
+      "bytes": 822861,
+      "sha256": "4f0cb84b49363c334aa364072618df2448a529e05a71cbef6a48ffa4b92d8d95"
+    },
+    "data/bestiary/shards/species-1537-1792.json": {
+      "bytes": 698378,
+      "sha256": "df89842781c8a8125d199500a8066a0ac2cd899fce4c1727d070ac26c5c67f40"
+    },
+    "data/bestiary/shards/species-1793-2048.json": {
+      "bytes": 884966,
+      "sha256": "43f78b8534ec7e9e9f6ddb21ddefe308125d4d6e9d964fbb68acf453d6dea693"
+    },
+    "data/bestiary/shards/species-2049-2304.json": {
+      "bytes": 829119,
+      "sha256": "1b50672a5649cdfd3df842ecbc67e4d7dfdb456caf9f1e47d8192aa590d2b9db"
+    },
+    "data/bestiary/shards/species-2305-2560.json": {
+      "bytes": 869012,
+      "sha256": "c86a67d263b978cc6291b1b542c5798e9df99a9123bc09e500f1d49686b20c68"
+    },
+    "data/bestiary/shards/species-2561-2816.json": {
+      "bytes": 920555,
+      "sha256": "fd41324133aaa763d2f191ff7abd6684db9fcf640bd86fd41024ea04f4c0b158"
+    },
+    "data/bestiary/shards/species-2817-3072.json": {
+      "bytes": 920652,
+      "sha256": "f6e27d2db6856f30aaa297cad9ee181820aa5039135b1e7d988ae198959de59c"
+    },
+    "data/bestiary/shards/species-3073-3224.json": {
+      "bytes": 454461,
+      "sha256": "1587c2dd16764b5243cfc5ee4a4e5e9102f76b33deda649b0afd0c3717bab805"
+    },
+    "data/bestiary/species-index.json": {
+      "bytes": 1266911,
+      "sha256": "62b5270765fa3662ec1027224c85588bb11667a0cf38992ae7bee9f813dedb3a"
+    },
+    "data/world/ecological-anchors.json": {
+      "bytes": 47800,
+      "sha256": "34b3dd03bcc894b2775f55ef856e0ec4e2156d184bb5be9f57bb2251d66da080"
+    },
+    "docs/BUILD_AUDIT.json": {
+      "bytes": 657,
+      "sha256": "5ea6e744a4b1bbb1a5152d61ac80922351864b0fe466a63cc0e30f5c57627e62"
+    },
+    "runtime/ngu-yeu-runtime.js": {
+      "bytes": 7109,
+      "sha256": "0eb394251799706c36543784dfd757c87c839a77fa47d515020ef0533fe983e9"
+    }
+  }
+}

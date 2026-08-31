@@ -1,0 +1,32 @@
+{
+  "species_count": 3224,
+  "anchor_count": 230,
+  "shard_count": 13,
+  "taxonomy_counts": {
+    "Động Sinh": 2350,
+    "Dị Sinh": 1,
+    "Khoáng Sinh": 60,
+    "Thực Sinh": 691,
+    "Hồn Sinh": 89,
+    "Khuẩn Sinh": 33
+  },
+  "macro_region_counts": {
+    "Trung Vực": 1341,
+    "Bắc Vực": 227,
+    "Nam Vực": 1085,
+    "Địa Uyên": 226,
+    "Đông Vực": 123,
+    "Cửu Thiên": 20,
+    "Tây Mạc": 76,
+    "Tứ Hải": 126
+  },
+  "legacy_term_hits_in_species_payload": {
+    "Tây Du": 0,
+    "Tam Thế": 0,
+    "Thiên Đình": 0,
+    "Địa Phủ": 0,
+    "Tu luyện:": 0,
+    "pháp lực": 0,
+    "pháp khí": 0
+  }
+}
